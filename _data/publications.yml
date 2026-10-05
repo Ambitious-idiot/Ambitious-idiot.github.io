@@ -1,3 +1,20 @@
+- id: ReDrive
+  title: "ReDrive: Shaping Representations with World Modeling for End-to-End Driving"
+  paper_url: "https://arxiv.org/abs/2609.33854"
+  pdf_url: "https://arxiv.org/pdf/2609.33854"
+  authors:
+    - "Yueting Zhu"
+    - "Shaoyu Chen"
+    - "**Yuehao Song**"
+    - "Hui Sun"
+    - "Qian Zhang"
+    - "Wenyu Liu"
+    - "Xinggang Wang"
+  badge: "arXiv2609.33854"
+  venue: ""
+  date: "2026-09"
+  highlight: false
+  
 - id: stream-forcing
   title: "Stream Forcing: Constructing Unified Training Trajectory for Robust Streaming Video Generation"
   paper_url: "https://arxiv.org/abs/2608.10439"
