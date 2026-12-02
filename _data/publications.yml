@@ -1,3 +1,21 @@
+- id: DriveEL
+  title: "DriveEL: Learning to Drive from Experience"
+  paper_url: "https://arxiv.org/abs/2612.01252"
+  pdf_url: "https://arxiv.org/pdf/2612.01252"
+  authors:
+    - "**Yuehao Song**"
+    - "Yueting Zhu"
+    - "Kaicheng Zhang"
+    - "Shaoyu Chen"
+    - "Hao Gao"
+    - "Hui Sun"
+    - "Qian Zhang"
+    - "Xinggang Wang"
+  badge: "arXiv2612.01252"
+  venue: ""
+  date: "2026-12"
+  highlight: true
+
 - id: ReDrive
   title: "ReDrive: Shaping Representations with World Modeling for End-to-End Driving"
   paper_url: "https://arxiv.org/abs/2609.33854"
