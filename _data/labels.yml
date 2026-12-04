@@ -1,0 +1,20 @@
+en:
+  home: Homepage
+  menu: Navigation menu
+  email: Email
+  scholar: Google Scholar
+  more: More
+  less: Less
+  highlights: Highlights
+  all_publications: All Publications
+  project: Project
+zh-CN:
+  home: 主页
+  menu: 导航菜单
+  email: 邮箱
+  scholar: 谷歌学术
+  more: 展开更多
+  less: 收起
+  highlights: 精选论文
+  all_publications: 全部论文
+  project: 项目主页

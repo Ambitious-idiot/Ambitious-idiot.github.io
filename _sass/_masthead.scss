@@ -34,6 +34,26 @@
 }
 
 .masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  .greedy-nav {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .language-switch {
+    flex: none;
+    padding: .5rem;
+    color: $masthead-link-color;
+
+    &:hover,
+    &:focus {
+      color: $masthead-link-color-hover;
+      text-decoration: underline;
+    }
+  }
 
   ul {
     margin: 0;
@@ -60,5 +80,3 @@
     font-weight: 700;
   }
 }
-
-

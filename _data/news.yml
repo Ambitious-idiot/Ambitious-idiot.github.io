@@ -1,14 +1,19 @@
 - date: "2026-12"
   content: "🎉🎉 Release [DriveEL paper](https://arxiv.org/abs/2612.01252) on arXiv."
+  content_zh: "🎉🎉 在 arXiv 上发布了 [DriveEL 论文](https://arxiv.org/abs/2612.01252)。"
 
 - date: "2026-03"
   content: "🎉🎉 Release [Senna-2 paper](https://arxiv.org/abs/2603.11219) on arXiv."
+  content_zh: "🎉🎉 在 arXiv 上发布了 [Senna-2 论文](https://arxiv.org/abs/2603.11219)。"
 
 - date: "2025-12"
   content: "🎉🎉 Release [Senna-2 project](https://ambitious-idiot.github.io/senna2-project), a dual-system driving VLA that explicitly aligns the VLM and the E2E model for consistent decision-making and planning."
+  content_zh: "🎉🎉 发布了 [Senna-2 项目](https://ambitious-idiot.github.io/senna2-project)。Senna-2 是一个双系统驾驶 VLA 模型，通过显式对齐视觉语言模型和端到端模型，使决策与规划保持一致。"
 
 - date: "2024-11"
   content: "🎉🎉 [ViTGaze](https://link.springer.com/article/10.1007/s44267-024-00064-9) is published in **Visual Intelligence**."
+  content_zh: "🎉🎉 [ViTGaze](https://link.springer.com/article/10.1007/s44267-024-00064-9) 发表于 **Visual Intelligence**。"
 
 - date: "2024-03"
   content: "🎉🎉 Release [ViTGaze](https://arxiv.org/abs/2403.12778) on arXiv."
+  content_zh: "🎉🎉 在 arXiv 上发布了 [ViTGaze](https://arxiv.org/abs/2403.12778)。"

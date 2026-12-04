@@ -1,16 +1,22 @@
+{% assign labels = site.data.labels[page.lang] | default: site.data.labels.en %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
+        <button aria-label="{{ labels.menu }}"><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">Homepage</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a target="_self" href="#about-me">{{ labels.home }}</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a target="_self" href="{{ link.url | remove_first: '/' }}">{% if page.lang == 'zh-CN' %}{{ link.title_zh }}{% else %}{{ link.title }}{% endif %}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      {% if page.lang == 'zh-CN' %}
+        <a class="language-switch" href="{{ '/' | relative_url }}" lang="en" hreflang="en" target="_self">English</a>
+      {% else %}
+        <a class="language-switch" href="{{ '/zh.html' | relative_url }}" lang="zh-CN" hreflang="zh-CN" target="_self">中文</a>
+      {% endif %}
     </div>
   </div>
 </div>
